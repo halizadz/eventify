@@ -5,7 +5,7 @@
 ![Nuxt.js](https://img.shields.io/badge/Nuxt.js-v3-00DC82?style=for-the-badge&logo=nuxt.js&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-Aplikasi manajemen event fullstack sederhana dengan role-based authentication. Dibangun menggunakan **Node.js + Express** untuk backend dan **Nuxt 3 + Tailwind CSS** untuk frontend. Cocok untuk portofolio mahasiswa atau developer pemula.
+Aplikasi manajemen event fullstack sederhana dengan role-based authentication. Dibangun menggunakan **Node.js + Express** untuk backend dan **Nuxt 3 + Tailwind CSS** untuk frontend.
 
 ---
 
